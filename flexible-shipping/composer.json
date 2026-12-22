@@ -63,7 +63,7 @@
         "wpdesk/wp-abtesting": "^2.0",
         "wpdesk/wp-code-sniffer": "^1.1",
         "wpdesk/wp-codeception": "^2.13.1",
-        "wpdesk/wp-forms": "^2",
+        "wpdesk/wp-forms": "^2.4.13",
         "wpdesk/wp-helpscout-beacon": "^1.6",
         "wpdesk/wp-logs": "^1.11.0",
         "wpdesk/wp-mutex": "^1.1",
@@ -133,6 +133,6 @@
             "url": "https://gitlab.octolize.dev/api/v4/group/wpdesk/-/packages/composer/"
         }
     },
-    "version": "6.13.12",
+    "version": "6.13.13",
     "type": "wordpress-plugin"
 }

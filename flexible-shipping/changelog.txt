@@ -1,5 +1,8 @@
 === Flexible Shipping Changelog ===
 
+= 6.13.12 - 2026-12-16 =
+* Fixed saving large shipping rules tables when the number of form fields exceeds the server limit. Incomplete submissions now keep the previously saved rules.
+
 = 6.13.11 - 2026-12-09 =
 * Shipping method descriptions in the Checkout block now display as plain text with correct character encoding and spacing. The classic checkout still displays HTML formatting.
 
